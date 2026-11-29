@@ -11,7 +11,7 @@ Built from [ful1e5/apple_cursor](https://github.com/ful1e5/apple_cursor).
 
 ## Contents
 
-- 21 static cursors (`.cur`)
+- 19 static cursors (`.cur`)
 - 2 animated cursors (`Busy.ani`, `Work.ani`)
 - `install.inf` – Windows scheme installer
 
